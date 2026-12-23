@@ -1,0 +1,36 @@
+{
+  "date": "20261224",
+  "label": "12/24",
+  "items": [
+    {
+      "name": "プリミエールさくら",
+      "total": "6.75",
+      "rent": "6.3万＋管理費0.45万",
+      "layout": "2LDK・60㎡",
+      "station": "萩原駅 徒歩4分",
+      "age": "築14年・RC",
+      "tag": "築14年・青いキッチン",
+      "url": "https://suumo.jp/chintai/jnc_000109490794/"
+    },
+    {
+      "name": "ノスタルジー弥生",
+      "total": "7.8",
+      "rent": "7.4万＋管理費0.4万",
+      "layout": "2LDK・61㎡",
+      "station": "観音寺駅 徒歩8分",
+      "age": "築11年・RC",
+      "tag": "築11年・LDK13.9畳",
+      "url": "https://suumo.jp/chintai/jnc_000059979696/"
+    },
+    {
+      "name": "Sun Space",
+      "total": "7.8",
+      "rent": "7.0万＋管理費0.8万",
+      "layout": "2LDK・55㎡",
+      "station": "観音寺駅 徒歩7分",
+      "age": "築13年・RC",
+      "tag": "築13年・最上階の角",
+      "url": "https://suumo.jp/chintai/jnc_000109654704/"
+    }
+  ]
+}

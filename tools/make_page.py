@@ -47,7 +47,7 @@ def main(path):
   <span class="yen">{esc(i['total'])}<small>万円/月</small></span>
   <span>{esc(i['layout'])}｜{esc(i['station'])}｜{esc(i['age'])}</span>
   <span class="tag">{esc(i['tag'])}</span></div>
-  <div class="go">SUUMOで見る ›</div>
+  <div class="go">くわしく見る ›</div>
 </a>"""
         for k, i in enumerate(items)
     )
@@ -84,7 +84,7 @@ footer{{font-size:12px;color:#888;margin:14px 4px}}
 <h1>{esc(title)}</h1>
 <img src="card.jpg" alt="今日のおすすめ一覧">
 {rows}
-<footer>一宮・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内（かんちゃんAIが毎朝えらんでいます）</footer>
+<footer>もとの条件：一宮・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内。足りない日は一部ゆるめています（かんちゃんAIが毎朝えらんでいます）</footer>
 </main></body></html>
 """
     out_dir = os.path.join(ROOT, "d", date)

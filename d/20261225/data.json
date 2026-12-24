@@ -1,0 +1,36 @@
+{
+  "date": "20261225",
+  "label": "12/25",
+  "items": [
+    {
+      "name": "アヴァンセ一宮",
+      "total": "8.9",
+      "rent": "8.4万＋管理費0.5万",
+      "layout": "1LDK・35㎡",
+      "station": "尾張一宮駅 徒歩9分",
+      "age": "新築・鉄骨",
+      "tag": "鉄骨・黒いキッチン",
+      "url": "https://suumo.jp/chintai/jnc_000108600180/"
+    },
+    {
+      "name": "エル・メゾン",
+      "total": "7.35",
+      "rent": "6.9万＋管理費0.45万",
+      "layout": "1LDK・33㎡",
+      "station": "木曽川駅 徒歩5分",
+      "age": "築2年・鉄骨",
+      "tag": "鉄骨・最上階南向き",
+      "url": "https://suumo.jp/chintai/jnc_000096712592/"
+    },
+    {
+      "name": "meLiV一宮八幡",
+      "total": "11.17",
+      "rent": "10.47万＋管理費0.7万",
+      "layout": "1LDK・42㎡",
+      "station": "西一宮駅 徒歩6分",
+      "age": "新築・RC",
+      "tag": "予算+1.17万・新築RC",
+      "url": "https://suumo.jp/chintai/jnc_000110665848/"
+    }
+  ]
+}

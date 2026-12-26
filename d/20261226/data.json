@@ -1,0 +1,36 @@
+{
+  "date": "20261226",
+  "label": "12/26",
+  "items": [
+    {
+      "name": "Fontainebleau",
+      "total": "7.5",
+      "rent": "7.0万＋管理費0.5万",
+      "layout": "1LDK・42㎡",
+      "station": "妙興寺駅 徒歩7分",
+      "age": "築4年・RC",
+      "tag": "LDK13畳・角部屋",
+      "url": "https://suumo.jp/chintai/jnc_000112049991/"
+    },
+    {
+      "name": "一宮ガーデンストリートS棟",
+      "total": "8.2",
+      "rent": "7.8万＋管理費0.4万",
+      "layout": "2LDK・60㎡",
+      "station": "西一宮駅 徒歩8分",
+      "age": "築16年・RC",
+      "tag": "築16年・黒いキッチン",
+      "url": "https://www.homes.co.jp/chintai/room/6bd46d74daecad8ccae6cf83868518a1a4060eb1/"
+    },
+    {
+      "name": "サンライズマンション18",
+      "total": "6.1",
+      "rent": "5.6万＋管理費0.5万",
+      "layout": "2LDK・54㎡",
+      "station": "石刀駅 徒歩8分",
+      "age": "築18年・RC",
+      "tag": "築18年・最上階の角",
+      "url": "https://suumo.jp/chintai/jnc_000107959827/"
+    }
+  ]
+}

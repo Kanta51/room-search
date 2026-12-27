@@ -1,0 +1,36 @@
+{
+  "date": "20261228",
+  "label": "12/28",
+  "items": [
+    {
+      "name": "ハピネス鶴田町",
+      "total": "8.5",
+      "rent": "7.9万＋管理費0.6万",
+      "layout": "1LDK・48㎡",
+      "station": "名鉄岐阜駅 徒歩15分",
+      "age": "築7年・RC",
+      "tag": "徒歩15分・LDK15畳",
+      "url": "https://suumo.jp/chintai/jnc_000111596268/"
+    },
+    {
+      "name": "コンフォーザ福住",
+      "total": "9.95",
+      "rent": "9.1万＋管理費0.85万",
+      "layout": "1LDK・44㎡",
+      "station": "JR岐阜駅 徒歩9分",
+      "age": "新築・鉄骨",
+      "tag": "鉄骨・黒いキッチン",
+      "url": "https://www.homes.co.jp/chintai/room/954f94cd73df6de71cb88b3cb5c601d00e36946f/"
+    },
+    {
+      "name": "リオリエント玉宮",
+      "total": "9.7",
+      "rent": "9.0万＋管理費0.7万",
+      "layout": "1LDK・43㎡",
+      "station": "名鉄岐阜駅 徒歩5分",
+      "age": "築5年・鉄骨",
+      "tag": "鉄骨・駅5分の最上階",
+      "url": "https://suumo.jp/chintai/jnc_000112041889/"
+    }
+  ]
+}

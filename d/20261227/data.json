@@ -1,0 +1,36 @@
+{
+  "date": "20261227",
+  "label": "12/27",
+  "items": [
+    {
+      "name": "プロスペレ加納桜道",
+      "total": "9.3",
+      "rent": "8.5万＋管理費0.8万",
+      "layout": "2LDK・46㎡",
+      "station": "JR岐阜駅 徒歩8分",
+      "age": "築5年・RC",
+      "tag": "対面キッチン・角部屋",
+      "url": "https://suumo.jp/chintai/jnc_000111942048/"
+    },
+    {
+      "name": "プレサンス岐阜ゼクシス",
+      "total": "8.33",
+      "rent": "7.38万＋管理費0.95万",
+      "layout": "1LDK・29㎡",
+      "station": "名鉄岐阜駅 徒歩6分",
+      "age": "築2年・RC",
+      "tag": "築2年・12階",
+      "url": "https://suumo.jp/chintai/jnc_000100072944/"
+    },
+    {
+      "name": "AZMOND",
+      "total": "9.55",
+      "rent": "8.9万＋管理費0.65万",
+      "layout": "2LDK・53㎡",
+      "station": "JR岐阜駅 徒歩5分",
+      "age": "築13年・RC",
+      "tag": "築13年・駅近角部屋",
+      "url": "https://suumo.jp/chintai/jnc_000110163224/"
+    }
+  ]
+}

@@ -84,7 +84,7 @@ footer{{font-size:12px;color:#888;margin:14px 4px}}
 <h1>{esc(title)}</h1>
 <img src="card.jpg" alt="今日のおすすめ一覧">
 {rows}
-<footer>もとの条件：一宮・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内。足りない日は一部ゆるめています（かんちゃんAIが毎朝えらんでいます）</footer>
+<footer>もとの条件：一宮市か岐阜駅周辺・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内。足りない日は一部ゆるめています（かんちゃんAIが毎朝えらんでいます）</footer>
 </main></body></html>
 """
     out_dir = os.path.join(ROOT, "d", date)

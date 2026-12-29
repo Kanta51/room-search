@@ -1,0 +1,36 @@
+{
+  "date": "20261229",
+  "label": "12/29",
+  "items": [
+    {
+      "name": "シャーメゾン サンク",
+      "total": "8.3",
+      "rent": "7.6万＋管理費0.7万",
+      "layout": "1LDK・34㎡",
+      "station": "JR岐阜駅 徒歩6分",
+      "age": "築3年・鉄骨",
+      "tag": "鉄骨・築3年で駅6分",
+      "url": "https://suumo.jp/chintai/jnc_000111835674/"
+    },
+    {
+      "name": "リオリエント安宅",
+      "total": "9.2",
+      "rent": "8.5万＋管理費0.7万",
+      "layout": "1LDK・41㎡",
+      "station": "名鉄岐阜駅 徒歩9分",
+      "age": "築4年・鉄骨",
+      "tag": "鉄骨・対面キッチン",
+      "url": "https://suumo.jp/chintai/jnc_000111484895/"
+    },
+    {
+      "name": "プレサンスロジェ岐阜ザ・レジデンス",
+      "total": "11.5",
+      "rent": "9.9万＋管理費1.6万",
+      "layout": "2LDK・48㎡",
+      "station": "JR岐阜駅 徒歩8分",
+      "age": "築4年・RC",
+      "tag": "予算+1.5万・分譲賃貸",
+      "url": "https://suumo.jp/chintai/jnc_000111742753/"
+    }
+  ]
+}

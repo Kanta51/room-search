@@ -1,0 +1,36 @@
+{
+  "date": "20261231",
+  "label": "12/31",
+  "items": [
+    {
+      "name": "ヴェル ドミール",
+      "total": "10.05",
+      "rent": "9.3万＋管理費0.75万",
+      "layout": "1LDK・40㎡",
+      "station": "名鉄岐阜駅 徒歩3分",
+      "age": "築8年・鉄骨",
+      "tag": "鉄骨・予算+0.05万",
+      "url": "https://suumo.jp/chintai/jnc_000110494129/"
+    },
+    {
+      "name": "S&S",
+      "total": "10.6",
+      "rent": "9.9万＋管理費0.7万",
+      "layout": "2LDK・59㎡",
+      "station": "尾張一宮駅 徒歩10分",
+      "age": "築12年・RC",
+      "tag": "予算+0.6万・築12年",
+      "url": "https://suumo.jp/chintai/jnc_000109820756/"
+    },
+    {
+      "name": "ペリエ ジュエ",
+      "total": "10.1",
+      "rent": "9.5万＋管理費0.6万",
+      "layout": "1LDK・61㎡",
+      "station": "JR岐阜駅 徒歩15分",
+      "age": "築9年・RC",
+      "tag": "予算+0.1万・徒歩15分",
+      "url": "https://suumo.jp/chintai/jnc_000111277706/"
+    }
+  ]
+}

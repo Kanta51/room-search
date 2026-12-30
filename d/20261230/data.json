@@ -1,0 +1,36 @@
+{
+  "date": "20261230",
+  "label": "12/30",
+  "items": [
+    {
+      "name": "S-RESIDENCE一宮altano",
+      "total": "10.55",
+      "rent": "9.55万＋管理費1.0万",
+      "layout": "1LDK・39㎡",
+      "station": "尾張一宮駅 徒歩13分",
+      "age": "新築・RC",
+      "tag": "予算+0.55万・徒歩13分",
+      "url": "https://suumo.jp/chintai/jnc_000112078555/"
+    },
+    {
+      "name": "リオリエント高森",
+      "total": "9.05",
+      "rent": "8.3万＋管理費0.75万",
+      "layout": "1LDK・40㎡",
+      "station": "名鉄岐阜駅 徒歩13分",
+      "age": "築5年・鉄骨",
+      "tag": "鉄骨・徒歩13分",
+      "url": "https://suumo.jp/chintai/jnc_000106062782/"
+    },
+    {
+      "name": "プランドール",
+      "total": "5.9",
+      "rent": "5.2万＋管理費0.7万",
+      "layout": "1LDK・45㎡",
+      "station": "石刀駅 徒歩8分",
+      "age": "築18年・RC",
+      "tag": "築18年・5万円台",
+      "url": "https://suumo.jp/chintai/jnc_000077782970/"
+    }
+  ]
+}

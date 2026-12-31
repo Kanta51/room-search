@@ -1,0 +1,36 @@
+{
+  "date": "20270101",
+  "label": "1/1",
+  "items": [
+    {
+      "name": "Comfort大宮",
+      "total": "9.25",
+      "rent": "8.7万＋管理費0.55万",
+      "layout": "2LDK・55㎡",
+      "station": "尾張一宮駅 徒歩15分",
+      "age": "築6年・鉄骨",
+      "tag": "鉄骨・徒歩15分",
+      "url": "https://www.homemate.co.jp/dtl-0000019694302/"
+    },
+    {
+      "name": "クレスティーク福住",
+      "total": "9.75",
+      "rent": "8.9万＋管理費0.85万",
+      "layout": "1LDK・49㎡",
+      "station": "JR岐阜駅 徒歩11分",
+      "age": "新築・鉄骨",
+      "tag": "鉄骨・徒歩11分",
+      "url": "https://suumo.jp/chintai/jnc_000109274843/"
+    },
+    {
+      "name": "ニッケガーデンコート花水木",
+      "total": "9.72",
+      "rent": "9.2万＋管理費0.52万",
+      "layout": "2LDK・69㎡",
+      "station": "今伊勢駅 徒歩3分",
+      "age": "築13年・鉄骨",
+      "tag": "鉄骨・築13年",
+      "url": "https://suumo.jp/chintai/jnc_000109302701/"
+    }
+  ]
+}

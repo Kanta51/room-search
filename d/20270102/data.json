@@ -1,0 +1,26 @@
+{
+  "date": "20270102",
+  "label": "1/2",
+  "items": [
+    {
+      "name": "Nothern Blue Town",
+      "total": "6.8",
+      "rent": "6.4万＋管理費0.4万",
+      "layout": "2LDK・58㎡",
+      "station": "玉ノ井駅 徒歩8分",
+      "age": "築15年・鉄骨",
+      "tag": "鉄骨・築15年",
+      "url": "https://suumo.jp/chintai/jnc_000111829936/"
+    },
+    {
+      "name": "ニッケノーブルハイツ一宮 B棟",
+      "total": "9.22",
+      "rent": "8.7万＋管理費0.52万",
+      "layout": "2LDK・64㎡",
+      "station": "今伊勢駅 徒歩6分",
+      "age": "築14年・鉄骨",
+      "tag": "鉄骨・築14年",
+      "url": "https://suumo.jp/chintai/jnc_000110803643/"
+    }
+  ]
+}

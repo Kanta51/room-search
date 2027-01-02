@@ -14,6 +14,7 @@ data.json の形:
      "tag": "LDK12畳・テラス付", "url": "https://suumo.jp/chintai/jnc_000111054564/"}
   ]
 }
+"dream": {items と同じ形の1件} を足すと、一覧の下に「👑夢の1件」として金色の枠で出る（なくてもよい）。
 同じフォルダに og.jpg（1200x630・リンクカード用）と card.jpg（縦長の一覧）を置いておくこと。
 d/<date>/index.html と、トップの index.html（最新日へのリンク）を書き出す。
 """
@@ -34,23 +35,29 @@ def main(path):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     date, label, items = data["date"], data["label"], data["items"]
+    dream = data.get("dream")
     n = len(items)
-    title = f"🏠 今日のおすすめ{n}件（{label}）"
+    plus = "＋夢の1件" if dream else ""
+    title = f"🏠 今日のおすすめ{n}件{plus}（{label}）"
     desc = " / ".join(f"{i['name']} {i['total']}万円" for i in items)
+    if dream:
+        desc += f" / 👑夢 {dream['name']} {dream['total']}万円"
     page_url = f"{BASE}/d/{date}/"
     nums = "①②③④⑤"
 
-    rows = "\n".join(
-        f"""<a class="item" href="{esc(i['url'])}">
-  <div class="no">{nums[k]}</div>
+    def row(i, no, cls=""):
+        return f"""<a class="item{cls}" href="{esc(i['url'])}">
+  <div class="no">{no}</div>
   <div class="txt"><b>{esc(i['name'])}</b>
   <span class="yen">{esc(i['total'])}<small>万円/月</small></span>
   <span>{esc(i['layout'])}｜{esc(i['station'])}｜{esc(i['age'])}</span>
   <span class="tag">{esc(i['tag'])}</span></div>
   <div class="go">くわしく見る ›</div>
 </a>"""
-        for k, i in enumerate(items)
-    )
+
+    rows = "\n".join(row(i, nums[k]) for k, i in enumerate(items))
+    if dream:
+        rows += "\n<h2>👑 夢の1件（お金が無限にあったら）</h2>\n" + row(dream, "👑", " dream")
 
     page = f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
@@ -71,6 +78,8 @@ main{{max-width:720px;margin:0 auto;padding:12px}}
 h1{{font-size:20px;margin:6px 4px 10px}}
 img{{width:100%;border-radius:12px;display:block}}
 .item{{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 12px;margin:10px 0;color:inherit;text-decoration:none}}
+h2{{font-size:16px;margin:18px 4px 0}}
+.dream{{box-shadow:inset 0 0 0 3px #e3b341}}
 .no{{font-size:26px;font-weight:900;color:#e0452b}}
 .txt{{flex:1;display:flex;flex-direction:column;gap:2px;font-size:14px}}
 .txt b{{font-size:16px}}
@@ -84,7 +93,7 @@ footer{{font-size:12px;color:#888;margin:14px 4px}}
 <h1>{esc(title)}</h1>
 <img src="card.jpg" alt="今日のおすすめ一覧">
 {rows}
-<footer>もとの条件：一宮市か岐阜駅周辺・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内。足りない日は一部ゆるめています（かんちゃんAIが毎朝えらんでいます）</footer>
+<footer>もとの条件：一宮市か岐阜駅周辺・RC・1LDK〜2LDK・管理費込み10万円以下・駅徒歩10分以内・築10年以内。足りない日は一部ゆるめています。夢の1件は条件なしです（かんちゃんAIが毎朝えらんでいます）</footer>
 </main></body></html>
 """
     out_dir = os.path.join(ROOT, "d", date)
